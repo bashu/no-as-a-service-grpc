@@ -1,7 +1,7 @@
 [project]
 name = "no-as-a-service-grpc"
 version = "1.0.0"
-description = "A lightweight gRPC microservice that returns random rejection or no reasons."
+description = "gRPC microservice that gives you a reason to say no"
 authors = [ { name = "Basil Sh.", email = "bashu@users.noreply.github.com" } ]
 requires-python = ">=3.14"
 classifiers = [
