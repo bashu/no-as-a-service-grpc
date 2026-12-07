@@ -17,7 +17,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-  "grpcio-tools~=1.86.0",
+  "grpcio-tools>=1.86",
   "pytest>=9.2",
   "pytest-asyncio>=1.5",
 ]
