@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package naas.v1;
+
+// Returns random rejection reasons.
+service NoService {
+  // Returns one reason chosen at random from the bundled list.
+  rpc GetReason(GetReasonRequest) returns (GetReasonResponse);
+}
+
+// Empty for now; a dedicated message leaves room for future fields.
+message GetReasonRequest {}
+
+message GetReasonResponse {
+  // A ready-made rejection reason.
+  string reason = 1;
+}
